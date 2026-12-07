@@ -1,0 +1,23 @@
+<!-- vision-law-card: {"title": "Giải thích Điều 18", "summary": "Giải thích Điều 18 Nghị định 21/2021"} -->
+# Giải thích Điều 18 
+
+Điều 18 cho phép chủ đầu tư dùng chính dự án đầu tư, hoặc các quyền và tài sản thuộc dự án đó, để bảo đảm nghĩa vụ. Điều kiện là luật không cấm chuyển nhượng dự án, và với một số dự án, hợp đồng phải mô tả theo căn cứ pháp lý của dự án. 
+---
+**Ba đoạn của điều**
+Đoạn một cho phép chủ đầu tư dùng dự án đầu tư mà Luật Đầu tư và luật liên quan không cấm chuyển nhượng. Căn cứ chủ yếu là việc dự án có chuyển nhượng được hay không, bởi bên nhận bảo đảm sau này có thể phải xử lý bằng cách chuyển nhượng dự án. 
+Đoạn hai nêu các thứ chủ đầu tư có thể dùng: toàn bộ dự án, quyền tài sản của mình về khai thác và quản lý dự án, quyền tài sản khác, hoặc tài sản khác thuộc dự án. Một nguồn nhận xét rằng nghị định có phân biệt giữa dự án đầu tư và quyền tài sản phát sinh từ dự án, vì theo BLDS 2015 dự án đầu tư theo Luật Đầu tư là tập hợp đề xuất bỏ vốn, không phải vật hay giấy tờ có giá. Cách phân biệt này giải thích vì sao đoạn hai liệt kê thêm từng quyền và tài sản bên trong dự án. 
+Đoạn ba đặt yêu cầu mô tả. Với dự án xây dựng nhà ở, dự án xây dựng công trình không phải nhà ở, hoặc dự án khác mà luật bắt buộc phải có Giấy chứng nhận, Quyết định của cơ quan nhà nước hoặc căn cứ pháp lý khác, hợp đồng bảo đảm phải thể hiện căn cứ đó. Một nguồn nhận xét rằng Điều 18 không đòi mô tả chi tiết, nhưng đoạn ba khẳng định phải có giấy tờ pháp lý và mô tả theo thông tin trên giấy tờ đó. 
+
+**Điều kiện chuyển nhượng dự án**
+Vì đoạn một gắn với khả năng chuyển nhượng, ta cần biết điều kiện chuyển nhượng. Theo khoản 1 Điều 46 Luật Đầu tư 2020, dự án chuyển nhượng không được bị chấm dứt hoạt động; nhà đầu tư nước ngoài nhận chuyển nhượng phải đáp ứng điều kiện tiếp cận thị trường; phải đáp ứng điều kiện về đất đai nếu gắn với đất; điều kiện về nhà ở và kinh doanh bất động sản nếu là dự án nhà ở; và các điều kiện trong chấp thuận chủ trương đầu tư hoặc Giấy chứng nhận đăng ký đầu tư. Điều 49 Nghị định 31/2021/NĐ-CP còn quy định bên nhận bảo đảm, như tổ chức tín dụng, được quyền chuyển nhượng dự án là tài sản bảo đảm và nhà đầu tư nhận chuyển nhượng kế thừa quyền, nghĩa vụ của chủ đầu tư cũ. 
+
+**Ví dụ minh họa**
+Ví dụ dự án nhà ở: anh Vượng là chủ đầu tư một dự án khu nhà ở. Anh vay ngân hàng, với anh Quyết đại diện bên nhận bảo đảm, và thế chấp toàn bộ dự án. Hợp đồng phải ghi các căn cứ pháp lý của dự án, ví dụ Giấy chứng nhận đăng ký đầu tư hoặc quyết định chấp thuận chủ trương đầu tư, quyết định giao đất, cho thuê đất, theo đoạn ba. Luật Nhà ở 2023 còn đòi hồ sơ dự án, thiết kế kỹ thuật được phê duyệt và Giấy chứng nhận hoặc quyết định giao đất, cho thuê đất, đồng thời việc thế chấp dự án phải bao gồm cả quyền sử dụng đất. Cần nhớ nguồn này nói về việc chủ đầu tư thế chấp tại tổ chức tín dụng. 
+Ví dụ chỉ dùng quyền tài sản: anh Vượng là chủ đầu tư một dự án bãi đỗ xe. Thay vì thế chấp cả dự án, anh chỉ dùng quyền khai thác, quản lý dự án và nguồn thu từ bãi xe để bảo đảm khoản vay từ anh Quyết. Đây là trường hợp đoạn hai cho phép. Khi đó nếu anh Quyết cần xử lý, ông chuyển nhượng quyền cho nhà đầu tư khác theo quy định, và vì quyền gắn với dự án, người mua phải được cơ quan đăng ký đầu tư chấp thuận. Phần này là ví dụ của tôi dựa trên cách đọc điều khoản.
+Ví dụ dự án bị cấm chuyển nhượng: anh Lâm là chủ đầu tư một dự án mà giấy chứng nhận đăng ký đầu tư ghi điều kiện không được chuyển nhượng, hoặc dự án đã bị chấm dứt hoạt động. Anh Lâm thế chấp dự án này cho anh Mạnh. Theo đoạn một, giao dịch không thuộc phạm vi cho phép của Điều 18, vì dự án bị cấm chuyển nhượng. Ví dụ này là suy luận của tôi từ đoạn một và điều kiện chuyển nhượng.
+
+**Điểm liên hệ với các điều khác**
+Điều 18 khác Điều 14: Điều 14 cho dùng quyền tài sản phát sinh từ hợp đồng, còn Điều 18 gắn với tư cách chủ đầu tư của dự án. Dự án đầu tư liên quan đến Điều 20, quy định rằng khi bên thế chấp đầu tư làm tăng giá trị tài sản thế chấp thì phần giá trị tăng thêm là tài sản thế chấp, còn bên thứ ba đầu tư thì cần sự đồng ý của bên nhận thế chấp. Điều này rất quan trọng với dự án vì dự án thường tiếp tục xây dựng sau khi thế chấp. 
+
+**Lưu ý khi làm bài**
+Khi gặp tình huống về dự án, hãy kiểm tra ba điều theo thứ tự: người bảo đảm có phải chủ đầu tư không; dự án có bị cấm chuyển nhượng hoặc chưa đủ điều kiện chuyển nhượng không; và hợp đồng có thể hiện căn cứ pháp lý của dự án không. Sau đó phân biệt rõ họ thế chấp toàn bộ dự án hay chỉ một phần quyền và tài sản bên trong, vì hai cách này có phạm vi bảo đảm và rủi ro xử lý khác nhau.
